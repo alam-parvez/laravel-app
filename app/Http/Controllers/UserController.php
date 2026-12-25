@@ -11,5 +11,5 @@ class UserController extends Controller
       $name="parvez alam";
       $users=['anil','parvez','zainu','khadija','irfa'];
         return view('user',['users'=>$users]);
-    }
+    }   
 }
