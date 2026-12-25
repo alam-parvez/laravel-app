@@ -1,8 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\UserController;
 
-$name="Parvez Alam";
-Route::view('/','welcome',["name"=>$name]);
-
+Route::get('/',[UserController::class,'index']);
 
