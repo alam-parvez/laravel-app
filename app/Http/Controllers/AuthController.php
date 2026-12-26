@@ -9,6 +9,7 @@ class AuthController extends Controller
 {
     //
     function login($type){
+        
         // // $type = "admin";
         // // return view('login',['type'=>$type]);
 
@@ -20,10 +21,6 @@ class AuthController extends Controller
         // }
 
         return view('user.login');
-
-        
-      
      
-        
     }
 }
