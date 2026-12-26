@@ -7,7 +7,7 @@
     <title>login Page</title>
 </head>
 <body>
-    <h1>Login Page</h1>
+    <h1>  {{$type}} Login Page</h1>
     
 </body>
 </html>
