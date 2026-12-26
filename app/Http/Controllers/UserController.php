@@ -13,3 +13,4 @@ class UserController extends Controller
         return view('user',['users'=>$users]);
     }   
 }
+
