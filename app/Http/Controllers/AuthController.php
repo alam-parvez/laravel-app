@@ -20,5 +20,6 @@ class AuthController extends Controller
         // }
 
         return view('user.login');
+        return view('user.login');
     }
 }
