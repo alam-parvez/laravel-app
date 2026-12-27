@@ -1,3 +1,3 @@
-<p>
-    this is a alert message component
+<p class=alert alert-"{{$type}}">
+    {{$msg}}
 </p>

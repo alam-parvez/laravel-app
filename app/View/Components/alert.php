@@ -11,9 +11,12 @@ class alert extends Component
     /**
      * Create a new component instance.
      */
-    public function __construct()
+    public $msg;
+    public $type;
+    public function __construct($msg,$type)
     {
-        //
+        $this->msg=$msg;
+        $this->type=$type;
     }
 
     /**
