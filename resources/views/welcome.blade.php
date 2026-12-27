@@ -7,9 +7,8 @@
          <x-alert msg="data has been saved"  type="info"></x-alert>
          <x-alert msg="data is not valid"  type="error"></x-alert>
          <x-alert msg="may be this is not valid user"  type="warning"></x-alert>
-        
-
-        <style>
+      
+      <style>
             
         .alert {
   padding: 12px 16px;
