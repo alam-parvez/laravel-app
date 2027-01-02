@@ -8,7 +8,7 @@
          <x-alert msg="data is not valid"  type="error"></x-alert>
          <x-alert msg="may be this is not valid user"  type="warning"></x-alert>
       
-      <style>dffdfdfgfgfg
+      <style>
             
         .alert {
   padding: 12px 16px;
