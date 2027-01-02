@@ -20,7 +20,7 @@
   font-size: 14px;
   line-height: 1.5;
 }
-
+  
 .alert-error {
   color: #842029;
   background-color: #f8d7da;
